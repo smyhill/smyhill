@@ -57,9 +57,3 @@ I enjoy owning complex technical problems from design through production, breaki
 ### Outside of work
 
 I like **cars, soccer, football, baseball, video games, reading, cooking, hiking, obscure facts, and learning about new things**. I also spend a lot of time building small software and hardware projects.
-
----
-
-<p align="center">
-  <sub>Leave systems better than you found them.</sub>
-</p>

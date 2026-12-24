@@ -13,7 +13,7 @@
   </a>
 </p>
 
-<p align="center"><a href="http://simon.myhill.net/">simon.myhill.net</a></p>
+<p align="center"><a href="https://simon.myhill.net/">simon.myhill.net</a></p>
 
 ---
 

@@ -13,6 +13,8 @@
   </a>
 </p>
 
+<p align="center"><a href="http://simon.myhill.net/">simon.myhill.net</a></p>
+
 ---
 
 ### About

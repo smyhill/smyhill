@@ -8,8 +8,8 @@
   <a href="https://www.linkedin.com/in/myhillsimon">
     <img src="https://img.shields.io/badge/LinkedIn-Simon%20Myhill-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:myhillsimon96@gmail.com">
-    <img src="https://img.shields.io/badge/Email-myhillsimon96%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:simon@myhill.net">
+    <img src="https://img.shields.io/badge/Email-simon%40myhill.net-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
